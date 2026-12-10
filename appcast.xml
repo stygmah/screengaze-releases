@@ -5,6 +5,34 @@
     <link>https://screengaze.studio</link>
     <description>Official Screengaze updates.</description>
     <item>
+      <title>Screengaze 0.4.27</title>
+      <pubDate>Thu, 10 Dec 2026 13:10:20 GMT</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>0.4.27</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;pre&gt;# Screengaze 0.4.27 beta
+
+## English
+
+The export watermark is now a compact badge in the upper-left corner. Timeline lanes show their name beside each symbol. Projects with a camera start in Show camera; Screen only and Camera only apply to a selected layout range. For captions imported from SRT or written by hand, word highlighting and Soft pulse are hidden, with a note that transcribing enables them.
+
+Zooms behave better around cuts. Deleting one piece of a zoom that a clip cut divides removes only that piece, and a zoom can be lengthened across a plain cut. The zoom settings panel no longer shows a doubled switch, its framing option reads &amp;quot;Follow&amp;quot;, and its help notes are quieter.
+
+This technical beta is for Macs with Apple silicon. Live purchase and activation, extended recording tests, and broader hardware validation remain pending.
+
+## Español
+
+La marca de agua de exportación ahora es una insignia compacta en la esquina superior izquierda. Las pistas de la línea de tiempo muestran su nombre junto a cada símbolo. Los proyectos con cámara empiezan en Mostrar cámara; Solo pantalla y Solo cámara se aplican a un tramo de composición seleccionado. En los subtítulos importados desde SRT o escritos a mano se ocultan el resaltado de palabras y el Pulso, con una nota que indica que transcribir los activa.
+
+Los zooms se comportan mejor alrededor de los cortes. Al borrar un trozo de un zoom dividido por un corte de clip se elimina solo ese trozo, y un zoom se puede alargar a través de un corte simple. El panel de ajustes del zoom ya no muestra un interruptor duplicado, su opción de encuadre dice &amp;quot;Seguir&amp;quot; y sus notas de ayuda son más discretas.
+
+Esta beta técnica es para Mac con Apple Silicon. Quedan pendientes la compra y activación en producción, las pruebas prolongadas de grabación y la validación en más equipos.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/stygmah/screengaze-releases/releases/download/v0.4.27/Screengaze-0.4.27-arm64.dmg" length="90907188" type="application/octet-stream" sparkle:edSignature="RaRe+R5+Y9mAwUADjf52ciBFrGNFlUCWNuVGd3MkSr6YgfAwyM7tcvWuVXwz+19uwrzVdDyxtSkHrwGEppAwAQ==" screengaze:sha256="c793bd3af28d3d7620be14f03ffc393a33b92a605301e622ef9360df854f31c6" />
+    </item>
+    <item>
       <title>Screengaze 0.4.25</title>
       <pubDate>Sun, 15 Nov 2026 16:38:01 GMT</pubDate>
       <sparkle:version>54</sparkle:version>
